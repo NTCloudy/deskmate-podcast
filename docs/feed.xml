@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>隔壁學霸不愛笑｜有聲書</title>
+    <link>https://ntcloudy.github.io/deskmate-podcast/</link>
+    <atom:link href="https://ntcloudy.github.io/deskmate-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-tw</language>
+    <description>《隔壁學霸不愛笑》有聲書。高一開學遲到四分鐘，嘴貧墊底的梁宥廷被安排坐在永遠的第一名、從來不笑的童映禾旁邊。一本只借他一個人的筆記本、一張寫著背面的便利貼——三年同班、雙視角展開的台灣高中純情慢熱戀愛故事。</description>
+    <itunes:author>NTCloudy</itunes:author>
+    <itunes:owner><itunes:name>NTCloudy</itunes:name><itunes:email>robinhood126936@gmail.com</itunes:email></itunes:owner>
+    <itunes:image href="https://ntcloudy.github.io/deskmate-podcast/img/cover.jpg"/>
+    <itunes:category text="Fiction"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>隔壁學霸不愛笑｜第一章　二十二號不講話</title>
+      <description>《隔壁學霸不愛笑》第一卷「高一上：坐在隔壁的第一名」　第一章　二十二號不講話。</description>
+      <enclosure url="https://ntcloudy.github.io/deskmate-podcast/audio/e001.mp3" length="7093868" type="audio/mpeg"/>
+      <guid isPermaLink="false">deskmate-e001.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 12:01:00 +0800</pubDate>
+      <itunes:duration>886</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://ntcloudy.github.io/deskmate-podcast/img/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
